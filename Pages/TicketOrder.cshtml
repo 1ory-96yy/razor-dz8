@@ -1,0 +1,44 @@
+@page
+@model WebApplication8.Pages.TicketOrderModel
+@{
+    ViewData["Title"] = "?????????? ??????";
+}
+
+<h2>?????????? ??????</h2>
+
+@if (Model.Success)
+{
+    <div class="alert alert-success">
+        <strong>?????????? ????????????!</strong><br />
+        ??'?: <b>@Model.TicketOrder.FullName</b><br />
+        ???? ?????: <b>@Model.TicketOrder.EventDate.ToShortDateString()</b><br />
+        ????????? ???????: <b>@Model.TicketOrder.TicketsCount</b>
+    </div>
+}
+else
+{
+    using (Html.BeginForm())
+    {
+        <div>
+            @Html.LabelFor(m => m.TicketOrder.FullName)
+            @Html.TextBoxFor(m => m.TicketOrder.FullName)
+            @Html.ValidationMessageFor(m => m.TicketOrder.FullName)
+        </div>
+        <div>
+            @Html.LabelFor(m => m.TicketOrder.Email)
+            @Html.TextBoxFor(m => m.TicketOrder.Email)
+            @Html.ValidationMessageFor(m => m.TicketOrder.Email)
+        </div>
+        <div>
+            @Html.LabelFor(m => m.TicketOrder.EventDate)
+            @Html.TextBoxFor(m => m.TicketOrder.EventDate, "{0:yyyy-MM-dd}", new { type = "date" })
+            @Html.ValidationMessageFor(m => m.TicketOrder.EventDate)
+        </div>
+        <div>
+            @Html.LabelFor(m => m.TicketOrder.TicketsCount)
+            @Html.TextBoxFor(m => m.TicketOrder.TicketsCount)
+            @Html.ValidationMessageFor(m => m.TicketOrder.TicketsCount)
+        </div>
+        <button type="submit">????????</button>
+    }
+}

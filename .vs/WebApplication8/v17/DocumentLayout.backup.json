@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Razer\\WebApplication8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|d:\\razer\\webapplication8\\webapplication8\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|solutionrelative:webapplication8\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|d:\\razer\\webapplication8\\pages\\userregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|solutionrelative:pages\\userregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|d:\\razer\\webapplication8\\webapplication8\\models\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|solutionrelative:webapplication8\\models\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|d:\\razer\\webapplication8\\webapplication8\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|solutionrelative:webapplication8\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|d:\\razer\\webapplication8\\webapplication8\\models\\ticketorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|solutionrelative:webapplication8\\models\\ticketorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|d:\\razer\\webapplication8\\pages\\userregister.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|solutionrelative:pages\\userregister.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|d:\\razer\\webapplication8\\pages\\feedbackcreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|solutionrelative:pages\\feedbackcreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|d:\\razer\\webapplication8\\pages\\feedbackcreate.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|solutionrelative:pages\\feedbackcreate.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|d:\\razer\\webapplication8\\pages\\productadd.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|solutionrelative:pages\\productadd.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|d:\\razer\\webapplication8\\pages\\productadd.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|solutionrelative:pages\\productadd.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|d:\\razer\\webapplication8\\pages\\ticketorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|solutionrelative:pages\\ticketorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|d:\\razer\\webapplication8\\pages\\ticketorder.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEF526E-80C9-4735-8509-7D6B6E76A6C3}|WebApplication8.csproj|solutionrelative:pages\\ticketorder.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TicketOrder.cshtml.cs",
+              "DocumentMoniker": "D:\\Razer\\WebApplication8\\Pages\\TicketOrder.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\TicketOrder.cshtml.cs",
+              "ToolTip": "D:\\Razer\\WebApplication8\\Pages\\TicketOrder.cshtml.cs",
+              "RelativeToolTip": "Pages\\TicketOrder.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T10:46:16.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TicketOrder.cshtml",
+              "DocumentMoniker": "D:\\Razer\\WebApplication8\\Pages\\TicketOrder.cshtml",
+              "RelativeDocumentMoniker": "Pages\\TicketOrder.cshtml",
+              "ToolTip": "D:\\Razer\\WebApplication8\\Pages\\TicketOrder.cshtml",
+              "RelativeToolTip": "Pages\\TicketOrder.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T10:46:13.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductAdd.cshtml.cs",
+              "DocumentMoniker": "D:\\Razer\\WebApplication8\\Pages\\ProductAdd.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\ProductAdd.cshtml.cs",
+              "ToolTip": "D:\\Razer\\WebApplication8\\Pages\\ProductAdd.cshtml.cs",
+              "RelativeToolTip": "Pages\\ProductAdd.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T10:46:07.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductAdd.cshtml",
+              "DocumentMoniker": "D:\\Razer\\WebApplication8\\Pages\\ProductAdd.cshtml",
+              "RelativeDocumentMoniker": "Pages\\ProductAdd.cshtml",
+              "ToolTip": "D:\\Razer\\WebApplication8\\Pages\\ProductAdd.cshtml",
+              "RelativeToolTip": "Pages\\ProductAdd.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T10:46:04.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FeedbackCreate.cshtml.cs",
+              "DocumentMoniker": "D:\\Razer\\WebApplication8\\Pages\\FeedbackCreate.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\FeedbackCreate.cshtml.cs",
+              "ToolTip": "D:\\Razer\\WebApplication8\\Pages\\FeedbackCreate.cshtml.cs",
+              "RelativeToolTip": "Pages\\FeedbackCreate.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T10:45:59.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FeedbackCreate.cshtml",
+              "DocumentMoniker": "D:\\Razer\\WebApplication8\\Pages\\FeedbackCreate.cshtml",
+              "RelativeDocumentMoniker": "Pages\\FeedbackCreate.cshtml",
+              "ToolTip": "D:\\Razer\\WebApplication8\\Pages\\FeedbackCreate.cshtml",
+              "RelativeToolTip": "Pages\\FeedbackCreate.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T10:45:56.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserRegister.cshtml.cs",
+              "DocumentMoniker": "D:\\Razer\\WebApplication8\\Pages\\UserRegister.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\UserRegister.cshtml.cs",
+              "ToolTip": "D:\\Razer\\WebApplication8\\Pages\\UserRegister.cshtml.cs",
+              "RelativeToolTip": "Pages\\UserRegister.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T10:45:51.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserRegister.cshtml",
+              "DocumentMoniker": "D:\\Razer\\WebApplication8\\Pages\\UserRegister.cshtml",
+              "RelativeDocumentMoniker": "Pages\\UserRegister.cshtml",
+              "ToolTip": "D:\\Razer\\WebApplication8\\Pages\\UserRegister.cshtml",
+              "RelativeToolTip": "Pages\\UserRegister.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T10:45:47.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Razer\\WebApplication8\\WebApplication8\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "WebApplication8\\Models\\Product.cs",
+              "ToolTip": "D:\\Razer\\WebApplication8\\WebApplication8\\Models\\Product.cs",
+              "RelativeToolTip": "WebApplication8\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T10:45:38.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TicketOrder.cs",
+              "DocumentMoniker": "D:\\Razer\\WebApplication8\\WebApplication8\\Models\\TicketOrder.cs",
+              "RelativeDocumentMoniker": "WebApplication8\\Models\\TicketOrder.cs",
+              "ToolTip": "D:\\Razer\\WebApplication8\\WebApplication8\\Models\\TicketOrder.cs",
+              "RelativeToolTip": "WebApplication8\\Models\\TicketOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T10:45:38.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Razer\\WebApplication8\\WebApplication8\\Models\\User.cs",
+              "RelativeDocumentMoniker": "WebApplication8\\Models\\User.cs",
+              "ToolTip": "D:\\Razer\\WebApplication8\\WebApplication8\\Models\\User.cs",
+              "RelativeToolTip": "WebApplication8\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T10:45:38.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Feedback.cs",
+              "DocumentMoniker": "D:\\Razer\\WebApplication8\\WebApplication8\\Models\\Feedback.cs",
+              "RelativeDocumentMoniker": "WebApplication8\\Models\\Feedback.cs",
+              "ToolTip": "D:\\Razer\\WebApplication8\\WebApplication8\\Models\\Feedback.cs",
+              "RelativeToolTip": "WebApplication8\\Models\\Feedback.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T10:45:38.34Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

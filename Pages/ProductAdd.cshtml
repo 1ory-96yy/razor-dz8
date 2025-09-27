@@ -1,0 +1,38 @@
+@page
+@model WebApplication8.Pages.ProductAddModel
+@{
+    ViewData["Title"] = "?????? ?????";
+}
+
+<h2>?????? ?????</h2>
+
+@if (Model.Success)
+{
+    <div class="alert alert-success">
+        <strong>????? ????????:</strong><br />
+        <b>@Model.Product.Name</b> — @Model.Product.Price ???<br />
+        <i>@Model.Product.Description</i>
+    </div>
+}
+else
+{
+    using (Html.BeginForm())
+    {
+        <div>
+            @Html.LabelFor(m => m.Product.Name)
+            @Html.EditorFor(m => m.Product.Name)
+            @Html.ValidationMessageFor(m => m.Product.Name)
+        </div>
+        <div>
+            @Html.LabelFor(m => m.Product.Price)
+            @Html.EditorFor(m => m.Product.Price)
+            @Html.ValidationMessageFor(m => m.Product.Price)
+        </div>
+        <div>
+            @Html.LabelFor(m => m.Product.Description)
+            @Html.EditorFor(m => m.Product.Description)
+            @Html.ValidationMessageFor(m => m.Product.Description)
+        </div>
+        <button type="submit">??????</button>
+    }
+}

@@ -1,0 +1,38 @@
+@page
+@model WebApplication8.Pages.FeedbackCreateModel
+@{
+    ViewData["Title"] = "???????? ??????";
+}
+
+<h2>???????? ??????</h2>
+
+@if (Model.Success)
+{
+    <div class="alert alert-success">
+        <strong>?????? ???????????:</strong><br />
+        <b>@Model.Feedback.Name</b> (@Model.Feedback.Email):<br />
+        <i>@Model.Feedback.Message</i>
+    </div>
+}
+else
+{
+    using (Html.BeginForm())
+    {
+        <div>
+            @Html.LabelFor(m => m.Feedback.Name)
+            @Html.TextBoxFor(m => m.Feedback.Name)
+            @Html.ValidationMessageFor(m => m.Feedback.Name)
+        </div>
+        <div>
+            @Html.LabelFor(m => m.Feedback.Email)
+            @Html.TextBoxFor(m => m.Feedback.Email)
+            @Html.ValidationMessageFor(m => m.Feedback.Email)
+        </div>
+        <div>
+            @Html.LabelFor(m => m.Feedback.Message)
+            @Html.TextAreaFor(m => m.Feedback.Message)
+            @Html.ValidationMessageFor(m => m.Feedback.Message)
+        </div>
+        <button type="submit">??????????</button>
+    }
+}
